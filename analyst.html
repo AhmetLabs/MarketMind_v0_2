@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MarketMind — Analyst Lab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="analyst">
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">M</span><span>MarketMind</span></a>
+    <nav class="nav">
+      <a href="index.html">Dashboard</a>
+      <a href="lesson.html">Learn</a>
+      <a href="quiz.html">Quiz</a>
+      <a class="active" href="analyst.html">Analyst Lab</a>
+    </nav>
+    <div class="profile-chip"><span class="avatar">A</span><span>Student</span></div>
+  </header>
+
+  <main class="shell analyst-shell">
+    <section class="case-hero">
+      <div>
+        <p class="eyebrow">ANALYST LAB · CASE 01</p>
+        <h1>Vertex Technologies</h1>
+        <p class="muted">Revenue is growing fast. Cash quality is not. Your job is to explain why.</p>
+      </div>
+      <span class="case-tag">Intermediate</span>
+    </section>
+
+    <section class="case-grid">
+      <article class="card">
+        <div class="card-head"><h2>Financial snapshot</h2><span class="pill">€M</span></div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Metric</th><th>2025</th><th>2026</th></tr></thead>
+            <tbody>
+              <tr><td>Revenue</td><td>800</td><td>1,000</td></tr>
+              <tr><td>Net Income</td><td>100</td><td>105</td></tr>
+              <tr><td>OCF</td><td>140</td><td>110</td></tr>
+              <tr><td>CapEx</td><td>50</td><td>80</td></tr>
+              <tr><td>Debt</td><td>250</td><td>400</td></tr>
+              <tr><td>Cash</td><td>100</td><td>130</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+      <article class="card reasoning-card">
+        <p class="eyebrow">YOUR ANALYSIS</p>
+        <h2>What is the strongest warning sign?</h2>
+        <div class="choice-stack">
+          <button class="analysis-choice" data-answer="weak">Revenue increased 25%</button>
+          <button class="analysis-choice" data-answer="strong">OCF falls while net income still rises</button>
+          <button class="analysis-choice" data-answer="weak">Market cap increased</button>
+          <button class="analysis-choice" data-answer="medium">Debt increased by €150M</button>
+        </div>
+        <div id="analysis-feedback" class="quiz-feedback hidden"></div>
+      </article>
+
+      <article class="card thesis-card">
+        <p class="eyebrow">INVESTMENT THESIS</p>
+        <h2>Write your first conclusion</h2>
+        <p class="muted">
+          Separate facts from hypotheses. Explain what you know, what you suspect, and what evidence you still need.
+        </p>
+        <textarea id="thesis-input" placeholder="Example: Revenue growth is strong, but cash conversion is weakening..."></textarea>
+        <div class="thesis-footer">
+          <span id="thesis-count" class="muted">0 characters</span>
+          <button id="save-thesis" class="btn secondary">Save thesis</button>
+        </div>
+        <p id="thesis-status" class="success-note hidden">Saved locally ✓</p>
+      </article>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+  <script src="analyst.js"></script>
+</body>
+</html>

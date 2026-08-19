@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MarketMind</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="dashboard">
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">M</span>
+      <span>MarketMind</span>
+    </a>
+    <nav class="nav">
+      <a class="active" href="index.html">Dashboard</a>
+      <a href="lesson.html">Learn</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="analyst.html">Analyst Lab</a>
+    </nav>
+    <div class="profile-chip">
+      <span class="avatar">A</span>
+      <span>Student</span>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">WELCOME BACK</p>
+        <h1>Build your financial edge.</h1>
+        <p class="muted hero-copy">
+          Learn concepts, test yourself, and apply what you know in analyst-style cases.
+        </p>
+      </div>
+      <div class="hero-stats">
+        <div class="mini-stat">
+          <span>🔥</span>
+          <div><strong id="streak-count">7</strong><small>day streak</small></div>
+        </div>
+        <div class="mini-stat">
+          <span>◈</span>
+          <div><strong id="coin-count">145</strong><small>MindCoins</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dashboard-grid">
+      <article class="card progress-card">
+        <div class="card-head">
+          <div>
+            <p class="eyebrow">CURRENT PATH</p>
+            <h2>Finance Fundamentals</h2>
+          </div>
+          <span class="pill">Level 1</span>
+        </div>
+
+        <div class="progress-meta">
+          <span id="progress-text">36 / 50 concepts mastered</span>
+          <strong id="progress-percent">72%</strong>
+        </div>
+        <div class="progress-bar" aria-label="Learning progress">
+          <div id="progress-fill" class="progress-fill"></div>
+        </div>
+
+        <div class="skill-grid">
+          <div class="skill"><span>Accounting</span><strong>88%</strong></div>
+          <div class="skill"><span>Investing</span><strong>72%</strong></div>
+          <div class="skill"><span>Valuation</span><strong>42%</strong></div>
+          <div class="skill"><span>Analysis</span><strong>35%</strong></div>
+        </div>
+      </article>
+
+      <article class="card daily-card">
+        <p class="eyebrow">TODAY</p>
+        <h2>Daily lesson</h2>
+        <p class="muted">5 concepts · about 8 minutes</p>
+        <div class="lesson-preview">
+          <span class="lesson-icon">📘</span>
+          <div>
+            <strong>Cash Flow & Valuation</strong>
+            <small>Continue where you left off</small>
+          </div>
+        </div>
+        <a class="btn primary" href="lesson.html">Start lesson →</a>
+      </article>
+
+      <article class="card challenge-card">
+        <p class="eyebrow">ANALYST LAB</p>
+        <h2>Vertex Technologies</h2>
+        <p class="muted">
+          Revenue is rising, but cash conversion is weakening. What is really happening?
+        </p>
+        <div class="metric-row">
+          <span><small>Revenue</small><strong>+25%</strong></span>
+          <span><small>FCF</small><strong>-67%</strong></span>
+          <span><small>Net debt</small><strong>↑</strong></span>
+        </div>
+        <a class="btn secondary" href="analyst.html">Open case</a>
+      </article>
+
+      <article class="card reward-card">
+        <div class="reward-orb">◈</div>
+        <div>
+          <p class="eyebrow">DAILY REWARD</p>
+          <h2>+15 MindCoins</h2>
+          <p class="muted">Claim once per day.</p>
+        </div>
+        <button id="claim-reward" class="btn ghost">Claim reward</button>
+      </article>
+
+      <article class="card weekly-card">
+        <div>
+          <p class="eyebrow">WEEKLY CHECK</p>
+          <h2>Ready to test yourself?</h2>
+          <p class="muted">5 questions from your recent concepts.</p>
+        </div>
+        <a class="btn secondary" href="quiz.html">Take weekly quiz</a>
+      </article>
+    </section>
+
+    <section class="levels-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">LEARNING MAP</p>
+          <h2>Your levels</h2>
+        </div>
+        <span class="muted">Progress unlocks harder paths.</span>
+      </div>
+
+      <div class="levels-grid">
+        <article class="level-card unlocked">
+          <span class="level-number">01</span>
+          <h3>Finance Fundamentals</h3>
+          <p>Statements, profit, cash, assets, debt and core ratios.</p>
+          <div class="tiny-bar"><div style="width:72%"></div></div>
+          <small>72% complete</small>
+        </article>
+
+        <article class="level-card">
+          <span class="level-number">02</span>
+          <h3>Financial Analysis</h3>
+          <p>Margins, cash quality, working capital and leverage.</p>
+          <div class="tiny-bar"><div style="width:31%"></div></div>
+          <small>31% complete</small>
+        </article>
+
+        <article class="level-card">
+          <span class="level-number">03</span>
+          <h3>Valuation</h3>
+          <p>Multiples, DCF, WACC, terminal value and scenario work.</p>
+          <div class="tiny-bar"><div style="width:12%"></div></div>
+          <small>12% complete</small>
+        </article>
+
+        <article class="level-card locked">
+          <span class="level-number">04</span>
+          <h3>Investment Banking</h3>
+          <p>M&A, comps, accretion/dilution and transaction thinking.</p>
+          <span class="lock-label">🔒 Unlock at Level 3</span>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

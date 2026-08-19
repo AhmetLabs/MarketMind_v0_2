@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MarketMind — Weekly Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="quiz">
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">M</span><span>MarketMind</span></a>
+    <nav class="nav">
+      <a href="index.html">Dashboard</a>
+      <a href="lesson.html">Learn</a>
+      <a class="active" href="quiz.html">Quiz</a>
+      <a href="analyst.html">Analyst Lab</a>
+    </nav>
+    <div class="profile-chip"><span class="avatar">A</span><span>Student</span></div>
+  </header>
+
+  <main class="quiz-shell">
+    <section class="quiz-panel">
+      <div class="card-head">
+        <div>
+          <p class="eyebrow">WEEKLY CHECK</p>
+          <h1>Finance Foundations Quiz</h1>
+        </div>
+        <span id="quiz-counter" class="pill">1 / 5</span>
+      </div>
+
+      <div class="quiz-progress progress-bar">
+        <div id="quiz-progress-fill" class="progress-fill"></div>
+      </div>
+
+      <div id="quiz-question-wrap" class="question-wrap">
+        <p id="question-type" class="eyebrow">DEFINITION</p>
+        <h2 id="quiz-question">What does Free Cash Flow measure?</h2>
+        <div id="answer-grid" class="answer-grid"></div>
+      </div>
+
+      <div id="quiz-feedback" class="quiz-feedback hidden"></div>
+      <button id="next-question" class="btn primary hidden">Next question →</button>
+    </section>
+
+    <aside class="quiz-side card">
+      <p class="eyebrow">YOUR SCORE</p>
+      <div class="score-ring"><strong id="score-number">0</strong><span>correct</span></div>
+      <p class="muted">Wrong answers return to your review queue.</p>
+    </aside>
+  </main>
+
+  <script src="app.js"></script>
+  <script src="quiz.js"></script>
+</body>
+</html>
